@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+coverage/
+api/src/generated/
+*.log
+.DS_Store
+backups/
+.sync/
+public/models/
+public/ort/
+
+# e2e outputs
+e2e/test-results/
+e2e/report/
+e2e/recordings/raw/
